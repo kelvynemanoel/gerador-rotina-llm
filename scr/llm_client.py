@@ -1,0 +1,1 @@
+# Função isolada para fazer a requisição REST para o Ollama

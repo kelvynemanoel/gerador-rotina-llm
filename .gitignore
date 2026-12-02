@@ -1,0 +1,7 @@
+# Ignora o .venv, __pycache__  e o .env oficial
+
+
+# DICAS PARA O GIT:
+# • Em vez de mandar tudo de uma vez na branch main, crie branches para cada parte
+#   (ex: feat/conexao-ollama, feat/prompt-tabela, docs/readme)
+#   e abra Pull Requests para mesclar na main.
